@@ -11,5 +11,6 @@ __pycache__/
 /.chart-data-*/
 /output/*
 !/output/Holmes_Paper_Presentation_Final.pptx
+!/output/Holmes_Paper_Presentation_With_Limitations.pptx
 /experiments/results/progress-*.json
 /experiments/results/eta-*.json

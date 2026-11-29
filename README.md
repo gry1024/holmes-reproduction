@@ -5,7 +5,7 @@
 | 内容 | 入口 |
 |---|---|
 | 实验总报告 | [原版重训、三组改进与融合权重敏感性分析](experiments/RESULTS.md) |
-| 汇报 PPT | [最终版：含重训对照与敏感性分析](output/Holmes_Paper_Presentation_Final.pptx) |
+| 汇报 PPT | [最新版：含重训对照、敏感性分析与局限](output/Holmes_Paper_Presentation_With_Limitations.pptx) |
 | 原始论文 | [Holmes_paper.pdf](Holmes_paper.pdf) |
 | 中文译版 | [PDF、LaTeX 源码与致谢](papers/holmes-zh/README.md) |
 | 中文精读笔记 | [Holmes论文精读笔记.pdf](notes/Holmes论文精读笔记.pdf) |
